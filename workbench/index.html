@@ -12,7 +12,7 @@
 <meta property="og:title" content="Workbench 3D — open-source 3D sketching">
 <meta property="og:description" content="Draw a shape, push and pull it into a solid, measure it. A free, native 3D sketching tool for Windows and Linux.">
 <meta property="og:url" content="https://ganpb.github.io/workbench/">
-<meta property="og:image" content="https://ganpb.github.io/workbench/images/01.png">
+<meta property="og:image" content="https://ganpb.github.io/workbench/images/bed-frame.png">
 <meta name="twitter:card" content="summary_large_image">
 <style>
   :root {
@@ -65,7 +65,7 @@
   p { margin: 0 0 14px; }
   ul { margin: 0 0 14px; padding-left: 22px; }
   li { margin: 5px 0; }
-  .shots { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
   .shots img { border: 1px solid var(--line); border-radius: 8px; }
   .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 28px; }
   table { width: 100%; border-collapse: collapse; font-size: 15px; margin: 6px 0 4px; }
@@ -101,12 +101,12 @@
   "description": "Free, open-source 3D sketching for Windows and Linux. Draw planar shapes, push and pull faces into solids, and measure, in a focused SketchUp-style workflow.",
   "url": "https://ganpb.github.io/workbench/",
   "downloadUrl": "https://github.com/GanPB/workbench-3d/releases/latest",
-  "screenshot": "https://ganpb.github.io/workbench/images/01.png",
+  "screenshot": "https://ganpb.github.io/workbench/images/bed-frame.png",
   "license": "https://opensource.org/license/mit",
   "isAccessibleForFree": true,
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
   "author": { "@type": "Organization", "name": "GanPB", "url": "https://github.com/GanPB" },
-  "softwareVersion": "1.0.2"
+  "softwareVersion": "0.2.0"
 }
 </script>
 </head>
@@ -144,11 +144,14 @@
         <p>Pull a face into a solid and the walls, edges and junctions follow. Faces can be moved,
           rotated, scaled, offset and filleted; coplanar work happens in the face's own plane so the
           result stays clean.</p>
+        <h3>Boards and joints</h3>
+        <p>Place stock boards, cut rabbets, grooves, dados, half laps, dovetails, mortises and tenons,
+          and rout edge profiles with a bit catalogue.</p>
       </div>
       <div>
         <h3>Measure and finish</h3>
-        <p>Measure distances, add text labels, group geometry, paint faces with procedural wood
-          finishes, and read exact dimensions in the Properties panel.</p>
+        <p>Measure distances, add text labels, group geometry, paint faces with colours, wood boards,
+          surfaces and patterns, and read exact dimensions in the Properties panel.</p>
         <h3>Keep it</h3>
         <p>Projects save in Workbench's own <code>.wb</code> text format, with auto-save and previews.
           Geometry leaves as <code>STL</code> or <code>OBJ</code> for printing and other tools.</p>
@@ -159,8 +162,12 @@
   <section>
     <h2>Screenshots</h2>
     <div class="shots">
-      <img src="images/01.png" alt="Workbench 3D modelling a 3D frame with a rectangular opening">
-      <img src="images/02.png" alt="Workbench 3D showing measurements and the object properties panel">
+      <img src="images/bed-frame.png" alt="Workbench 3D modelling a wooden bed frame with pillows and duvet">
+      <img src="images/chair.png" alt="Workbench 3D modelling a wooden dining chair">
+      <img src="images/dinner-table.png" alt="Workbench 3D modelling a wooden dining table with a table runner and candlesticks">
+      <img src="images/dovetail-box.png" alt="Workbench 3D modelling a wooden box with dovetail joints at all four corners">
+      <img src="images/finger-joint-box.png" alt="Workbench 3D modelling a wooden box with finger joints at all four corners">
+      <img src="images/router-bit-samples.png" alt="Workbench 3D showing ten labelled boards, one routed with each router bit">
     </div>
   </section>
 
